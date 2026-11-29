@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · **Deutsch** · [Magyar](README.hu.md)
 
-**Version:** 2.3.3 · **Zuletzt aktualisiert:** 2026-11-22
+**Version:** 2.3.4 · **Zuletzt aktualisiert:** 2026-11-29
 
 Oberflächensprachen: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -23,6 +23,7 @@ Dame fără frontiere („Dame ohne Grenzen“) ist ein interaktiver Atlas der F
 - Lokales Spiel „Lokal spielen · vs KI“: Du wählst die Farbe (Weiß / Schwarz) und die Stufe (Leicht / Mittel / Fortgeschritten), mit „Neues Spiel“, „Rückgängig“, „Hinweis“ und „Entspannter Modus“ (Schlagen nicht zwingend).
 - „⧉ Partie kopieren“ und „⤓ .txt speichern“ im Spielfenster: ein Kopf (Variante, Brett, Stufe, Ergebnis) und die Züge in Koordinatennotation (kein offizielles PDN); lokal erzeugt.
 - Lokale Engines: generisch parametrisiert, Türme (Bashni, Lasca), arithmetische Wertung (Damath) und Hybrid Schach×Dame (Cheskers), mit Alpha-Beta-Suche. Die App warnt mit ⚠ vor nur näherungsweise implementierten Varianten.
+- **Treue-Abzeichen** — jede spielbare Variante hat eine Stufe: 3 getreu (ohne ⚠-Hinweis), 2 vereinfacht (Grundregeln vorhanden, feine Details vereinfacht), 1 angenähert (eine prägende Mechanik fehlt oder die Regeln sind nachgebildet). Sichtbar auf der Karte, im Variantenblatt und in der Liste unter „Über“. Die Stufen sind aus den vorhandenen ⚠-Hinweisen abgeleitet (nicht aus einer Prüfung an offiziellen Regelwerken) und warten auf die Durchsicht des Autors. KI-gestützte Übersetzung.
 - CSV-Export der Liste und BibTeX-Zitat.
 - Helles/dunkles Design, Textgröße „lesbar“.
 

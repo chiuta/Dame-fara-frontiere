@@ -2,7 +2,7 @@
 
 **English** · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Version:** 2.3.3 · **Last updated:** 2026-11-22
+**Version:** 2.3.4 · **Last updated:** 2026-11-29
 
 **Status:** stable; review 2026-10-27 applied (see CHANGELOG.md); unified local multiplayer is **planned**, not yet implemented · **Offline:** complete (no network requests)
 
@@ -27,6 +27,7 @@ Dame fără frontiere ("Draughts without borders") is an interactive atlas of th
 - **AI levels are real (verified by simulation)**: `tools/niveluri-sim.mjs` plays 50 AI-vs-AI games per pairing (English/Russian/Brazilian, alternating colours): Medium beats Easy 50–0 (z=7.07), Advanced beats Easy 49–0 with 1 draw (z=7). This concerns those 3 variants only, not a guarantee for all variants.
 - "⧉ Copy the game" and "⤓ Save .txt" in the game window: a header (variant, board, level, result) and the moves in coordinate notation (not official PDN); generated locally.
 - Local engines: generic parameterised, tower-based (Bashni, Lasca), arithmetic-score (Damath) and a chess×draughts hybrid (Cheskers), with alpha-beta search. The app warns with ⚠ about variants implemented approximately.
+- **Fidelity badge** — each playable variant has a level: 3 faithful (no ⚠ note), 2 simplified (the basic rules exist, fine details are simplified), 1 approximate (a defining mechanic is missing or the rules are reconstructed). It is shown on the card, in the variant sheet and in the list in “About”. The levels are derived from the existing ⚠ notes (not from a check against official rulebooks) and await the author's review.
 - CSV export of the list and BibTeX citation.
 - Light/dark theme, "legible" text size.
 

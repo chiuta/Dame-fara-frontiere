@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Português** · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versão:** 2.3.3 · **Última atualização:** 2026-11-22
+**Versão:** 2.3.4 · **Última atualização:** 2026-11-29
 
 Idiomas da interface: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -23,6 +23,7 @@ Dame fără frontiere («Damas sem fronteiras») é um atlas interativo da famí
 - Jogo local «Jogar localmente · vs IA»: escolhe a cor (Brancas / Pretas) e o nível (Fácil / Médio / Avançado), com «Novo jogo», «Anular», «Dica» e «Modo descontraído» (captura não obrigatória).
 - «⧉ Copiar a partida» e «⤓ Guardar .txt» na janela de jogo: um cabeçalho (variante, tabuleiro, nível, resultado) e as jogadas em notação por coordenadas (não é PDN oficial); geradas localmente.
 - Motores locais: genérico parametrizado, de torres (Bashni, Lasca), de pontuação aritmética (Damath) e híbrido xadrez×damas (Cheskers), com pesquisa alfa-beta. A aplicação avisa com ⚠ as variantes implementadas de forma aproximada.
+- **Insígnia de fidelidade** — cada variante jogável tem um nível: 3 fiel (sem nota ⚠), 2 simplificada (as regras básicas existem, os detalhes finos estão simplificados), 1 aproximada (falta uma mecânica essencial ou as regras estão reconstruídas). Aparece no cartão, na ficha da variante e na lista de «Sobre». Os níveis são deduzidos das notas ⚠ existentes (não de uma verificação face a regulamentos oficiais) e aguardam a revisão do autor. Tradução assistida por IA.
 - Exportação CSV da lista e citação BibTeX.
 - Tema claro/escuro, tamanho de texto «legível».
 

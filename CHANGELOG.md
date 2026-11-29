@@ -1,5 +1,9 @@
 # Jurnal de modificări
 
+## 2.3.4 — 2026-11-29
+
+- Nou: **insignă de fidelitate** pentru fiecare variantă jucabilă (3 fidelă, 2 simplificată, 1 aproximativă), pe card, în fișa variantei și în lista ⚠ din «Despre»; text în 8 limbi (cele 7 neromâne, asistate de AI), afișat ca text, nu doar culoare. Nivelurile sunt deduse din notele ⚠ existente, nu dintr-o verificare față de regulamente oficiale; revizuirea lor rămâne a autorului. Test nou: `tests/fidelitate.test.mjs`.
+
 ## 2.3.3 — 2026-11-19
 
 - La 320 px, în germană, antetul nu mai provoacă derulare orizontală: casetele de statistică stau două pe rând, iar „Brettgrößen” încape (constatat de bateria adversarială din 19 noiembrie 2026, verificat înainte/după)

@@ -2,7 +2,7 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versiune:** 2.3.3 · **Ultima actualizare:** 2026-11-22
+**Versiune:** 2.3.4 · **Ultima actualizare:** 2026-11-29
 
 **Stare:** stabilă; recenzia din 2026-10-27 aplicată (vezi CHANGELOG.md); modul multiplayer local unificat este **planificat**, neimplementat · **Offline:** complet (fără cereri de rețea)
 
@@ -27,6 +27,7 @@ Dame fără frontiere este un atlas interactiv al familiei de jocuri de dame (re
 - **Nivelurile AI sunt reale (verificat prin simulare)**: `tools/niveluri-sim.mjs` rulează 50 de partide AI-vs-AI pe pereche (englez/rus/brazilian, culori alternate): Mediu bate Ușor 50–0 (z=7,07), Avansat bate Ușor 49–0 cu 1 remiză (z=7). Rezultatul este despre aceste 3 variante, nu o garanție pentru toate variantele.
 - „⧉ Copiază partida” și „⤓ Salvează .txt” în fereastra de joc: antet (variantă, tablă, nivel, rezultat) și mutările în notație pe coordonate (nu PDN oficial); generate local.
 - Motoare locale: generic parametrizat, de turnuri (Bașni, Lasca), de scor aritmetic (Damath) și hibrid șah×dame (Cheskers), cu căutare alpha-beta. Aplicația avertizează cu ⚠ variantele implementate aproximativ.
+- **Insignă de fidelitate** — fiecare variantă jucabilă are un nivel: 3 fidelă (fără nota ⚠), 2 simplificată (regulile de bază există, detaliile fine sunt simplificate), 1 aproximativă (lipsește o mecanică definitorie sau regulile sunt reconstruite). Se vede pe card, în fișa variantei și în lista din «Despre». Nivelurile sunt deduse din notele ⚠ existente (nu dintr-o verificare față de regulamente oficiale) și așteaptă revizuirea autorului.
 - Export CSV al listei și citare BibTeX.
 - Temă luminoasă/întunecată, mărime text „lizibil”.
 

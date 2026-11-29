@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar**
 
-**Verzió:** 2.3.3 · **Utolsó frissítés:** 2026-11-22
+**Verzió:** 2.3.4 · **Utolsó frissítés:** 2026-11-29
 
 A felület nyelvei: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -23,6 +23,7 @@ A Dame fără frontiere („Dáma határok nélkül”) a dámajátékok család
 - Helyi játék „Játék helyben · MI ellen”: kiválasztod a színt (Világos / Sötét) és a szintet (Könnyű / Közepes / Haladó), „Új játék”, „Visszavonás”, „Tipp” és „Lazított mód” (nem kötelező ütés) lehetőséggel.
 - „⧉ Játszma másolása” és „⤓ .txt mentése” a játékablakban: fejléc (változat, tábla, szint, eredmény) és a lépések koordinátajelölésben (nem hivatalos PDN); helyben generálva.
 - Helyi motorok: általános paraméterezhető, tornyos (Bashni, Lasca), aritmetikai pontszámú (Damath) és sakk×dáma hibrid (Cheskers), alfa-béta kereséssel. Az alkalmazás ⚠ jellel figyelmeztet a közelítőleg megvalósított változatokra.
+- **Hűségjelvény** — minden játszható változat kap egy szintet: 3 hű (⚠ jelölés nélkül), 2 egyszerűsített (az alapszabályok megvannak, a finom részletek egyszerűsítettek), 1 közelítő (egy meghatározó mechanika hiányzik vagy a szabályok újraalkotottak). Látszik a kártyán, a változat lapján és a „Névjegy” listájában. A szintek a meglévő ⚠ megjegyzésekből származnak (nem hivatalos szabálykönyvekkel való ellenőrzésből), és a szerző felülvizsgálatára várnak. MI-támogatott fordítás.
 - A lista CSV-exportja és BibTeX-hivatkozás.
 - Világos/sötét téma, „olvasható” szövegméret.
 

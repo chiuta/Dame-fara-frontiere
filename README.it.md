@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · **Italiano** · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versione:** 2.3.3 · **Ultimo aggiornamento:** 2026-11-22
+**Versione:** 2.3.4 · **Ultimo aggiornamento:** 2026-11-29
 
 Lingue dell'interfaccia: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -23,6 +23,7 @@ Dame fără frontiere («Dama senza frontiere») è un atlante interattivo della
 - Gioco locale «Gioca in locale · vs IA»: scegli il colore (Bianchi / Neri) e il livello (Facile / Medio / Avanzato), con «Nuova partita», «Annulla», «Suggerimento» e «Modalità rilassata» (presa non obbligatoria).
 - «⧉ Copia la partita» e «⤓ Salva .txt» nella finestra di gioco: un'intestazione (variante, scacchiera, livello, risultato) e le mosse in notazione per coordinate (non PDN ufficiale); generate in locale.
 - Motori locali: generico parametrizzato, a torri (Bashni, Lasca), a punteggio aritmetico (Damath) e ibrido scacchi×dama (Cheskers), con ricerca alfa-beta. L'applicazione avvisa con ⚠ le varianti implementate in modo approssimativo.
+- **Distintivo di fedeltà** — ogni variante giocabile ha un livello: 3 fedele (senza nota ⚠), 2 semplificata (le regole di base ci sono, i dettagli fini sono semplificati), 1 approssimativa (manca una meccanica caratteristica o le regole sono ricostruite). Compare sulla scheda, nella pagina della variante e nell'elenco di «Informazioni». I livelli derivano dalle note ⚠ esistenti (non da una verifica sui regolamenti ufficiali) e attendono la revisione dell'autore. Traduzione assistita da IA.
 - Esportazione CSV dell'elenco e citazione BibTeX.
 - Tema chiaro/scuro, dimensione del testo «leggibile».
 
