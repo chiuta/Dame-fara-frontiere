@@ -65,7 +65,7 @@ Descarcă `index.html` și deschide-l în browser; nu necesită internet.
 
 ## Licență
 
-Licență MIT — vezi fișierul `LICENSE`. Antetul din `index.html` și textul din interfață indică aceeași licență (o mențiune anterioară „CC-BY-SA 4.0” din interfață a fost eliminată la audit, 2026-10-11, pentru a elimina contradicția).
+Licență Apache-2.0 — vezi fișierul `LICENSE`. Antetul din `index.html` și textul din interfață indică aceeași licență (o mențiune anterioară „CC-BY-SA 4.0” din interfață a fost eliminată la audit, 2026-10-11, pentru a elimina contradicția).
 
 ## Istoric / Changelog
 
@@ -100,4 +100,4 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf. Aplicația menți
 
 ## Rezumat
 
-Un atlas cu 25 de variante de dame, plus 12 intrări de lexicon, cu adversari AI locali (căutare alfa-beta) pentru variantele jucabile. Un singur fișier HTML, interfață în română, fără cereri externe; tema și variantele explorate se păstrează în localStorage (prefix `dff_`). Din 1.1.0: o „Masă de joc” cu joc online în doi prin WebRTC (semnalizare manuală, fără server), un analizor local simplu, un puzzle zilnic determinist, explicații „de ce nu pot muta?”, joc cu tastatura cu anunțuri vocale și un turneu Elo local. Licență MIT (vezi LICENSE).
+Un atlas cu 25 de variante de dame, plus 12 intrări de lexicon, cu adversari AI locali (căutare alfa-beta) pentru variantele jucabile. Un singur fișier HTML, interfață în română, fără cereri externe; tema și variantele explorate se păstrează în localStorage (prefix `dff_`). Din 1.1.0: o „Masă de joc” cu joc online în doi prin WebRTC (semnalizare manuală, fără server), un analizor local simplu, un puzzle zilnic determinist, explicații „de ce nu pot muta?”, joc cu tastatura cu anunțuri vocale și un turneu Elo local. Licență Apache-2.0 (vezi LICENSE).

@@ -61,7 +61,7 @@ Descarga `index.html` y ábrelo en el navegador; no requiere internet.
 
 ## Licencia
 
-Licencia MIT — véase el archivo `LICENSE`. La cabecera de `index.html` y el texto de la interfaz indican la misma licencia (una mención anterior de «CC-BY-SA 4.0» en la interfaz se eliminó en la auditoría, 2026-10-11, para eliminar la contradicción).
+Licencia Apache-2.0 — véase el archivo `LICENSE`. La cabecera de `index.html` y el texto de la interfaz indican la misma licencia (una mención anterior de «CC-BY-SA 4.0» en la interfaz se eliminó en la auditoría, 2026-10-11, para eliminar la contradicción).
 
 ## Historial / Changelog
 
@@ -90,4 +90,4 @@ Alexio — Alexandru-Ionuț Chiuță, contacto: alexio@trom.tf. La aplicación m
 
 ## Resumen
 
-Un atlas de 25 variantes del juego de damas más 12 entradas de léxico, con adversarios IA locales (búsqueda alfa-beta) para las variantes jugables. Un único archivo HTML, interfaz en rumano, sin solicitudes externas; el tema y las variantes exploradas se guardan en localStorage (prefijo `dff_`). Desde la 1.1.0: una «Mesa de juego» con partida de dos en línea mediante WebRTC (señalización manual, sin servidor), un analizador local sencillo, un problema diario determinista, explicaciones «¿por qué no puedo mover?», juego con teclado con anuncios hablados y un torneo Elo local. Licencia MIT (véase LICENSE).
+Un atlas de 25 variantes del juego de damas más 12 entradas de léxico, con adversarios IA locales (búsqueda alfa-beta) para las variantes jugables. Un único archivo HTML, interfaz en rumano, sin solicitudes externas; el tema y las variantes exploradas se guardan en localStorage (prefijo `dff_`). Desde la 1.1.0: una «Mesa de juego» con partida de dos en línea mediante WebRTC (señalización manual, sin servidor), un analizador local sencillo, un problema diario determinista, explicaciones «¿por qué no puedo mover?», juego con teclado con anuncios hablados y un torneo Elo local. Licencia Apache-2.0 (véase LICENSE).

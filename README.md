@@ -65,7 +65,7 @@ Download `index.html` and open it in a browser; it does not require internet.
 
 ## License
 
-MIT License — see the `LICENSE` file. The header in `index.html` and the text in the interface indicate the same license (an earlier "CC-BY-SA 4.0" mention in the interface was removed during the audit, 2026-10-11, to eliminate the contradiction).
+Apache License 2.0 — see the `LICENSE` file. The header in `index.html` and the text in the interface indicate the same license (an earlier "CC-BY-SA 4.0" mention in the interface was removed during the audit, 2026-10-11, to eliminate the contradiction).
 
 ## History / Changelog
 

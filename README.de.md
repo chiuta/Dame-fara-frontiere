@@ -61,7 +61,7 @@ Lade `index.html` herunter und öffne die Datei im Browser; es ist kein Internet
 
 ## Lizenz
 
-MIT-Lizenz — siehe Datei `LICENSE`. Der Kopf von `index.html` und der Text der Oberfläche nennen dieselbe Lizenz (ein früherer Hinweis „CC-BY-SA 4.0“ in der Oberfläche wurde beim Audit, 2026-10-11, entfernt, um den Widerspruch zu beseitigen).
+Apache-2.0-Lizenz — siehe Datei `LICENSE`. Der Kopf von `index.html` und der Text der Oberfläche nennen dieselbe Lizenz (ein früherer Hinweis „CC-BY-SA 4.0“ in der Oberfläche wurde beim Audit, 2026-10-11, entfernt, um den Widerspruch zu beseitigen).
 
 ## Verlauf / Changelog
 

@@ -61,7 +61,7 @@ Téléchargez `index.html` et ouvrez-le dans le navigateur ; aucune connexion in
 
 ## Licence
 
-Licence MIT — voir le fichier `LICENSE`. L'en-tête de `index.html` et le texte de l'interface indiquent la même licence (une mention antérieure « CC-BY-SA 4.0 » dans l'interface a été supprimée lors de l'audit, 2026-10-11, pour éliminer la contradiction).
+Licence Apache-2.0 — voir le fichier `LICENSE`. L'en-tête de `index.html` et le texte de l'interface indiquent la même licence (une mention antérieure « CC-BY-SA 4.0 » dans l'interface a été supprimée lors de l'audit, 2026-10-11, pour éliminer la contradiction).
 
 ## Historique / Changelog
 

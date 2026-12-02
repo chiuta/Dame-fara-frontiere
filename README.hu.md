@@ -61,7 +61,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg böngészőben; nem igényel in
 
 ## Licenc
 
-MIT-licenc — lásd a `LICENSE` fájlt. Az `index.html` fejléce és a felület szövege ugyanazt a licencet jelzi (a felületen korábban szereplő „CC-BY-SA 4.0” említést az auditkor, 2026-10-11-én eltávolították az ellentmondás megszüntetése érdekében).
+Apache-2.0-licenc — lásd a `LICENSE` fájlt. Az `index.html` fejléce és a felület szövege ugyanazt a licencet jelzi (a felületen korábban szereplő „CC-BY-SA 4.0” említést az auditkor, 2026-10-11-én eltávolították az ellentmondás megszüntetése érdekében).
 
 ## Előzmények / Changelog
 

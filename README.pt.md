@@ -61,7 +61,7 @@ Descarregue `index.html` e abra-o no navegador; não requer internet.
 
 ## Licença
 
-Licença MIT — ver o ficheiro `LICENSE`. O cabeçalho de `index.html` e o texto da interface indicam a mesma licença (uma menção anterior a «CC-BY-SA 4.0» na interface foi removida na auditoria, 2026-10-11, para eliminar a contradição).
+Licença Apache-2.0 — ver o ficheiro `LICENSE`. O cabeçalho de `index.html` e o texto da interface indicam a mesma licença (uma menção anterior a «CC-BY-SA 4.0» na interface foi removida na auditoria, 2026-10-11, para eliminar a contradição).
 
 ## Histórico / Changelog
 
@@ -89,4 +89,4 @@ Auditoria: 2026-10-10 — verificado com Playwright e axe-core (WCAG 2.1 AA, amb
 Alexio — Alexandru-Ionuț Chiuță, contacto: alexio@trom.tf. A aplicação menciona Atlantykron, Editura Tornada e Centrul StrING.
 
 ## Resumo
-Um atlas de 25 variantes do jogo de damas mais 12 entradas de léxico, com adversários IA locais (pesquisa alfa-beta) para as variantes jogáveis. Um único ficheiro HTML, interface em romeno, sem pedidos externos; o tema e as variantes exploradas são guardados em localStorage (prefixo `dff_`). Desde a 1.1.0: uma «Mesa de jogo» com jogo a dois online por WebRTC (sinalização manual, sem servidor), um analisador local simples, um problema diário determinista, explicações «porque não posso jogar?», jogo com teclado com anúncios falados e um torneio Elo local. Licença MIT (ver LICENSE).
+Um atlas de 25 variantes do jogo de damas mais 12 entradas de léxico, com adversários IA locais (pesquisa alfa-beta) para as variantes jogáveis. Um único ficheiro HTML, interface em romeno, sem pedidos externos; o tema e as variantes exploradas são guardados em localStorage (prefixo `dff_`). Desde a 1.1.0: uma «Mesa de jogo» com jogo a dois online por WebRTC (sinalização manual, sem servidor), um analisador local simples, um problema diário determinista, explicações «porque não posso jogar?», jogo com teclado com anúncios falados e um torneio Elo local. Licença Apache-2.0 (ver LICENSE).
