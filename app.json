@@ -18,8 +18,8 @@
   "storageKeys": [
     "dff_"
   ],
-  "sizeBytes": 1100866,
-  "sha256": "3ad3634dc5f670e53bd0befff11ce312a5863646eac18639bce06d67f144c389",
+  "sizeBytes": 1101848,
+  "sha256": "08a72d501e73696cea7b7462adad347da22522afd5b85400ec4d4523cd19e5cf",
   "csp": {
     "present": true,
     "directives": {
@@ -76,7 +76,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",

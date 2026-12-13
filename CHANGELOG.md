@@ -1,5 +1,10 @@
 # Jurnal de modificări
 
+## Neversionat — 2026-12-13
+
+- Statistici: buton „Resetează scorul local” (cu confirmare) sub linia de scor; mesajele noi în mecanismul existent `dm.*` (RO/EN, restul limbilor cad pe EN ca până acum)
+- Teste: resetarea scorului în statistici.test.mjs
+
 ## 2.3.5 — 2026-12-13
 
 - Reparat: scriptul principal era blocat de propriul CSP (hash SHA-256 rămas în urmă după relicențierea Apache-2.0), iar aplicația nu mai pornea; hash-ul a fost recalculat.

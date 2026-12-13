@@ -23,5 +23,13 @@ check("datele sunt în localStorage (english, nivel 2 = [1,1,1])", raw && JSON.s
 await page.evaluate(() => { const P = window.__dame8.P(); P.hot = true; P.over = "w"; P.recorded = false; window.__dame8.after(); });
 const raw2 = await page.evaluate(() => { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (/wl\.stats/.test(k)) return localStorage.getItem(k); } return null; });
 check("partida în doi (hot-seat) nu intră în statistică", raw2 === JSON.stringify(raw), raw2);
+// [improve-2026-12] resetare scor local, cu confirmare
+await page.evaluate(() => { window.__dame8.P().hot = false; });
+await page.click('#levelseg [data-lvl="2"]');
+check("butonul de resetare e vizibil când există scoruri", await page.evaluate(() => !document.getElementById("wlreset").hidden), null);
+await page.click("#wlreset"); await page.waitForTimeout(300);
+await page.getByRole("button", {name: /^(Da|Yes)$/}).click(); await page.waitForTimeout(300);
+check("după resetare, scorul revine la zero", /0 victorii · 0 remize · 0 înfrângeri/.test(await stat()), await stat());
+check("după resetare, butonul se ascunde", await page.evaluate(() => document.getElementById("wlreset").hidden), null);
 check("0 cereri de rețea și 0 erori", st.net.length === 0 && st.errs.length === 0, [st.net, st.errs]);
 await browser.close(); summary();
