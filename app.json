@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "dame-fara-frontiere",
   "name": "Dame fără frontiere — Atlas variante de dame",
-  "version": "2.3.5",
-  "updated": "2026-12-13",
+  "version": "2.4.0",
+  "updated": "2026-12-26",
   "description": "Atlas al jocului de dame: variante regionale, istorice, ortogonale si moderne. Toate variantele jucabile local impotriva unui AI didactic, prin patru motoare. 100% offline, zero dependente. Atelier Atlantykron - Centrul StrING.",
   "egress": [],
   "permissions": [
@@ -18,8 +18,8 @@
   "storageKeys": [
     "dff_"
   ],
-  "sizeBytes": 1140826,
-  "sha256": "6d7f9fd57ed9a9ba1e6531c2b17ddf781f71bad7b848815fa18486d22bdf4ea4",
+  "sizeBytes": 1141505,
+  "sha256": "80a0267f700934e60488cb4dd67db7b7163d0bde914685b1ea5a85ff50d5ebae",
   "csp": {
     "present": true,
     "directives": {
