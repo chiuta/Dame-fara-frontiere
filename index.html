@@ -8937,7 +8937,7 @@ TBL.addDict({
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
 }
 </style>
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:; script-src 'self' blob: 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-YhnnBNmbxkLcu2xG7hGViW2U8IJmiqBnrSu1hUAj3Lw=' 'sha256-MTZjqdVUjV1hsF+JhmCtgeDHYfAsTrG21UtziozQcuk=' 'sha256-ixCig0cvL9xQLa1nn2zOyUVRwb3r2NPix1PQA6NRkbw=' 'sha256-bj9mJI/DyrPAxv6NJY56uStL5PmEVvtz/CRJvZ2tS7w=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-RSlYofqKbjvX4Un6ohgvB4lnNMIEZ1m+21fqBHCvT6s=' 'sha256-pAWxGlw5xh/lThzf38FRNlAOyxQGdpBA5CLgybzBptE=' 'sha256-Bfc0iYlFTYfOvlTxnc5Sqpg1j9DP+eo/scNwLOPhrNA=' 'sha256-VDkunBB7aMrUazzzyAqyVCk1baD+nInoJJj1yKeM218=' 'sha256-zC8Rs81Lqjke6y8AXVwH2sT/UFwH+B89zvM3SkHCgN0=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; connect-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:; script-src 'self' blob: 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-YhnnBNmbxkLcu2xG7hGViW2U8IJmiqBnrSu1hUAj3Lw=' 'sha256-MTZjqdVUjV1hsF+JhmCtgeDHYfAsTrG21UtziozQcuk=' 'sha256-ixCig0cvL9xQLa1nn2zOyUVRwb3r2NPix1PQA6NRkbw=' 'sha256-bj9mJI/DyrPAxv6NJY56uStL5PmEVvtz/CRJvZ2tS7w=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-RSlYofqKbjvX4Un6ohgvB4lnNMIEZ1m+21fqBHCvT6s=' 'sha256-pAWxGlw5xh/lThzf38FRNlAOyxQGdpBA5CLgybzBptE=' 'sha256-/o09ennv3XkQPyc3DTjyH25E8JrCMMQXnbOyiECsxfw=' 'sha256-VDkunBB7aMrUazzzyAqyVCk1baD+nInoJJj1yKeM218=' 'sha256-RoIlkJjgS8Rs/0vcGvXAlAr46z6MKJbSUckBkDbpFDU=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; connect-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="application-version" content="2.4.1">
 <meta name="last-updated" content="2026-12-27">
@@ -10087,7 +10087,7 @@ input[type=search],input[type=text],input[type=number]{min-height:24px}
 
   var M={ normRules:rules, rules:rules, initialBoard:initialBoard, genMoves:genMoves, applyMove:applyMove,
     result:result, bestMove:bestMove, count:count, other:other, cell:cell, cellBg:cellBg, meta:meta,
-    moveGain:moveGain, opAt:opAt, isPromoRow:isPromoRow };
+    moveGain:moveGain, opAt:opAt, isPromoRow:isPromoRow, clone:clone };
   if(typeof module!=='undefined'&&module.exports) module.exports=M; else root.DAMATH=M;
 })(typeof self!=='undefined'?self:this);
 
@@ -10616,7 +10616,8 @@ function dotsTxt(d){ var s=""; for(var i=1;i<=4;i++) s+= i<=(d||0)?"●":"○"; 
 
 /* ================= PLAY ================= */
 var P=null;
-function snap(){ return {board:P.board.slice(), side:P.side, clock:P.clock, ml:P.moves.length}; }
+function copyBoard(b){ return P.eng.clone ? P.eng.clone(b) : b.slice(); } // Damath ține scorul ca proprietăți pe tablă
+function snap(){ return {board:copyBoard(P.board), side:P.side, clock:P.clock, ml:P.moves.length}; }
 function ruleConf(v){ var kind=engineOf(v); if(kind==="damath"||kind==="cheskers") return {}; var base=(kind==="tower"?TOWERS:ENGINES)[v.play]||{}; var c={}; for(var k in base) c[k]=base[k]; if(kind==="gen" && P && P.relaxed) c.captureMandatory=false; return c; }
 function openPlay(v){
   if(P&&P.online) r8netClose(); R8AN.token++;
@@ -10766,7 +10767,7 @@ function undo(){
   P.snaps.pop();
   while(P.snaps.length>1 && P.snaps[P.snaps.length-1].side!==P.user) P.snaps.pop();
   var s=P.snaps[P.snaps.length-1];
-  P.board=s.board.slice(); P.side=s.side; P.clock=s.clock; P.moves=P.moves.slice(0,s.ml);
+  P.board=copyBoard(s.board); P.side=s.side; P.clock=s.clock; P.moves=P.moves.slice(0,s.ml);
   P.over=null; P.last=null; clearSel(); refresh();
   if(P.side!==P.user) maybeAI();
 }
